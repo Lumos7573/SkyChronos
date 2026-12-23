@@ -26,13 +26,7 @@ torchrun --standalone --nproc_per_node=4 train_skychronos.py
 python evaluate.py
 ```
 
-The per-process batch sizes in `configs/simvp.json` and `configs/skychronos.json` give global batches of 128 and 64 on four GPUs.
-For one device, use `python train_simvp.py` and `python train_skychronos.py`.
-Each stage saves the checkpoint with the lowest validation loss.
-Evaluation writes forecasts and scores to `<output_dir>/evaluation/`.
-
-Use separate output directories for each forecasting run. Reuse the same video checkpoint (seed 42).
-The forecasting seed defaults to 2002. The visual settings are:
+Use separate output directories for each forecasting run. The visual settings are:
 
 | Configuration | use_historical_covariates | use_future_covariates |
 | --- | --- | --- |
