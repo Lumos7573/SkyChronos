@@ -38,3 +38,29 @@ Use separate output directories for each forecasting run. The visual settings ar
 
 `evaluation_results/` contains the original validation and external test forecasts and metrics.
 Each prediction row includes measured PV power, the median and 21 quantiles in kW at eight horizons.
+
+## References
+
+### SimVP
+
+```bibtex
+@InProceedings{Gao_2022_CVPR,
+  author    = {Gao, Zhangyang and Tan, Cheng and Wu, Lirong and Li, Stan Z.},
+  title     = {SimVP: Simpler Yet Better Video Prediction},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  month     = {June},
+  year      = {2022},
+  pages     = {3170-3180}
+}
+```
+
+### Chronos-2
+
+```bibtex
+@article{ansari2025chronos2,
+  title  = {Chronos-2: From Univariate to Universal Forecasting},
+  author = {Abdul Fatir Ansari and Oleksandr Shchur and Jaris Küken and Andreas Auer and Boran Han and Pedro Mercado and Syama Sundar Rangapuram and Huibin Shen and Lorenzo Stella and Xiyuan Zhang and Mononito Goswami and Shubham Kapoor and Danielle C. Maddix and Pablo Guerron and Tony Hu and Junming Yin and Nick Erickson and Prateek Mutalik Desai and Hao Wang and Huzefa Rangwala and George Karypis and Yuyang Wang and Michael Bohlke-Schneider},
+  year   = {2025},
+  url    = {https://arxiv.org/abs/2510.15821}
+}
+```
