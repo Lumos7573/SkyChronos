@@ -42,6 +42,5 @@ The forecasting seed defaults to 2002. The visual settings are:
 
 ## Archived results
 
-`seed_results.csv` reports 15-minute scores for seeds 2000–2004.
-`evaluation_seed_2002/` contains the original validation and external test forecasts and metrics.
+`evaluation_results/` contains the original validation and external test forecasts and metrics.
 Each prediction row includes measured PV power, the median and 21 quantiles in kW at eight horizons.
